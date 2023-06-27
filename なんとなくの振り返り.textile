@@ -5,7 +5,7 @@
 enum = 列挙
 
 例
-enum @PlayerState@//@付きは変更可
+enum #PlayerState#//#付きは変更可
 ｛
 　　　　　 0000,
           1111,
@@ -18,13 +18,13 @@ enum @PlayerState@//@付きは変更可
 その後、enumの後に入れたクラス名の後に他の定義のネームを入れて使用。
 
 例
- @PlayerState@ "@@_state@@ = @PlayerState@.@@@Normal@@@;//@1は最初に定義した名前と同じにする
+ #PlayerState# ##_state## = #PlayerState#.###Normal###;//#1は最初に定義した名前と同じにする
 ＿＿＿＿＿＿＿＿＿＿＿＿＿＿＿＿＿＿＿＿＿＿＿＿＿＿＿＿＿＿＿＿＿＿＿＿＿＿
 ちなみにテストプレイ用に[SerializeField]を使用できるようにするのもアリ。
 その後は、ネームの後にクラス名に「.」をつけてその列挙したものを入れる。
 
 例
-if (@@_state @@== @PlayerState@.@@@Paralyzed@@@)//@3は最初に列挙したものの中から取り出すこと
+if (##_stat ## == #PlayerState#.###Paralyzed###)//#3は最初に列挙したものの中から取り出すこと
         {
             _rb.velocity = dir * _speed * _speedReductionRatioOnParalyzed;
         }
