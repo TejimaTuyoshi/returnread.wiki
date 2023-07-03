@@ -1,1 +1,3 @@
-Welcome to the returnread wiki!
+手嶋健によるなんとなくのご紹介ページです。
+
+どうか暖かい目で見てくれると幸いです。
