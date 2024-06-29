@@ -1,3 +1,4 @@
+  * [[メモ帳]]
 API =>Application Programming Interface
 
 簡単に言えば、情報をネット上で管理すること。
