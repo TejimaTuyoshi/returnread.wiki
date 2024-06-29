@@ -72,7 +72,11 @@ JavaScript ≠ JSON
 
 書き方は「近い」が厳密にいうと所々は異なる。
 
+JSON データの送信や受け取ったデータの JSON 解析は、Unity でビルドインされている。
 
+JsonUtility.FromJson　=> JSON からオブジェクトを作成。
+
+NameData nameData = JsonUtility.FromJson<NameData>(request.downloadHandler.text);//テキストをJSON化
 
 
 
