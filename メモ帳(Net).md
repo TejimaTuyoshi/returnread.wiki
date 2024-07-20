@@ -78,6 +78,12 @@ VR(XR)開発を行う際、デバッグは現実の物を見ないと確認し�
 
 Webで行っているため、型がふわふわしていて決まっていない場合もあり得るので大分危険。
 
+msgでは一時的なデータの保持のため、保存は不可能だがflowでは保存をすることが可能。
+
+stringでもintでも保存は可能になっている。
+
+UnityWebRequestTexture.GetTexture(urlGitHub);これで、UnityにWeb上の画像を取得してTexture型に収納する。
+
 
 
 
