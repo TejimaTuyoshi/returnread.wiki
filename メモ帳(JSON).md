@@ -78,7 +78,9 @@ JsonUtility.FromJson　=> JSON からオブジェクトを作成。
 
 NameData nameData = JsonUtility.FromJson<NameData>(request.downloadHandler.text);//テキストをJSON化
 
+JsonUtilityは既存のUnityにあり、Jsonを使用可能にできる。
 
+他にもJsonに使用可能なものがあるが、幅広く使用することが可能なものを使用する。
 
 
 
