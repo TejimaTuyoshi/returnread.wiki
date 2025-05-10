@@ -1,1 +1,1 @@
-  * [[memo(java)]]
+  * [[memo(web)]]
